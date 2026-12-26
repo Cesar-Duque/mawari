@@ -134,7 +134,7 @@ section.pad{padding:clamp(72px,9vw,140px) var(--pad)}
 
 /* os cantos invisíveis dos lugares girados passam da tela */
 #reserva{overflow-x:clip;background:var(--paper);color:var(--ink);display:grid;grid-template-columns:1fr 1fr;gap:7vw;align-items:start}
-#reserva>div{position:sticky;top:96px}
+@media(min-height:640px){#reserva>div{position:sticky;top:96px}}
 #reserva :focus-visible{outline-color:var(--red)}
 /* sala de tatame vista de cima. quatro esteiras e meia, no arranjo tradicional em giro */
 .roda{--m:min(100%,540px,max(340px,100svh - 340px));position:relative;width:var(--m);aspect-ratio:1;margin:28px auto 0;container-type:inline-size;overflow:hidden;background:center/100%;box-shadow:0 18px 40px #17110f4d;user-select:none;-webkit-user-select:none}
